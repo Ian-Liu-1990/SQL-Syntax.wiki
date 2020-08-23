@@ -1,1 +1,1 @@
-Welcome to the SQL- wiki!
+## SQL語法 依照優先權順序
