@@ -53,11 +53,34 @@ WHERE T1.Column IN (
 ```
 
 ### MINUS
+* **定義** :　[將(第一個查詢結果集) 減去- (***同時存在***於第一個查詢結果集與第二個查詢結果集的資料紀錄)，然後返回其結果。返回的資料集欄位名稱，通常會依據第一個 SELECT 查詢的欄位名稱。兩個 SELECT ***查詢的欄位需要是相同的資料型別及順序***。]()
+
+* **範例** : [想查出有在台灣地區銷售但是沒有在中國大陸地區銷售的產品](https://www.fooish.com/sql/minus.html)
 
 ```SQL
 SELECT *
  FROM T1
-UNION
+MINUS
 SELECT *
  FROM T2
+```
+* **其他２種模擬MINUS**
+
+１. NOT IN + 子查詢INNER JOIN : [所呈現的只有T1表，~**沒有多JOIN T2不重要的資訊進來**~]()
+```SQL
+SELECT *
+FROM T1
+WHERE T1.Column NOT IN (
+    SELECT T1.Column
+    FROM T1 
+         INNER JOIN T2 ON T1.Column = T2.Column
+)
+```
+
+２. LEFT JOIN + IS NULL : [與MINUS結果相同，網站證明](https://www.mysqltutorial.org/mysql-minus/)
+```SQL
+SELECT *
+FROM T1
+  LEFT JOIN T2 ON T1.Column = T2.Column
+Where T1 IS NULL
 ```
