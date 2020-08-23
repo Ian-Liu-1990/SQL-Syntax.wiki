@@ -35,14 +35,14 @@ SELECT *
 ```
 * **其他２種模擬INTERSECT**
 
-１. INNER JOIN(要加DISTINCT刪除重複項) : [**但兩張表有合併**，顯示兩者的共同欄位，還包括各自表內資訊]()
+１. **INNER JOIN(要加DISTINCT刪除重複項)** : [**但兩張表有合併**，顯示兩者的共同欄位，還包括各自表內資訊]()
 ```SQL
 SELECT DISTINCT *
 FROM T1
 INNER JOIN T2 ON T1.Column = T2.Column
 ```
 
-２. Where + IN子查詢 : [**但兩張表~沒有合併~**，只是顯示兩者的共同欄位]()
+２. **Where + IN子查詢** : [**但兩張表~沒有合併~**，只是顯示兩者的共同欄位]()
 ```SQL
 SELECT DISTINCT *
 FROM T1
@@ -66,7 +66,7 @@ SELECT *
 ```
 * **其他２種模擬MINUS**
 
-１. NOT IN + 子查詢INNER JOIN : [所呈現的只有T1表，~**沒有多JOIN T2不重要的資訊進來**~]()
+１. **NOT IN + 子查詢INNER JOIN** : [所呈現的只有T1表，~**沒有多JOIN T2不重要的資訊進來**~]()
 ```SQL
 SELECT *
 FROM T1
@@ -77,7 +77,7 @@ WHERE T1.Column NOT IN (
 )
 ```
 
-２. LEFT JOIN + IS NULL : [與MINUS結果相同，網站證明](https://www.mysqltutorial.org/mysql-minus/)
+２. **LEFT JOIN + IS NULL** : [與MINUS結果相同，網站證明](https://www.mysqltutorial.org/mysql-minus/)
 ```SQL
 SELECT *
 FROM T1
