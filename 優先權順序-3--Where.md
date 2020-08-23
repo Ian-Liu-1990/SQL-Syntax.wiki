@@ -26,4 +26,14 @@
 |[]|指定範圍內的任意字[A-Z]，A到Z都可以|**Where 書名 LIKE** [新台]北市 [查詢**新北市，台北市**]()|
 |[^]|排除指定範圍內的字[^A-C]，A到C都會忽略|**Where 書名 LIKE** [^新][縣市]% [除了**新北市，新竹市和新竹縣**，都查的到]()|
 
-### ５. **ALL / ANY** : 子查詢和聚集Having
+### ５. **ALL / ANY** : WHERE子查詢和聚集Having
+* [**語法**](https://www.w3schools.com/sql/sql_any_all.asp)
+1. ALL [等於 FOR ALL 等於 AND(全部條件滿足)]()
+    1. A > ALL B
+    2. A < ALL B
+    3. A >= ALL B
+    4. A <= ALL B
+
+* **範例** : 查詢茶類產品質料中那些產品的建議單價 比 果汁類產品中所有建議單價都高
+
+2. ANY [等於 FOR SOME 等於 OR(有一條件滿足即可)]()
