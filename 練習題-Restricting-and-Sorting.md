@@ -86,7 +86,7 @@ WHERE Last_Name LIKE "______"
 ```
  
 8. 
-```
+```SQL
 SELECT last_name
 FROM employees
 WHERE Last_Name LIKE "__e"
