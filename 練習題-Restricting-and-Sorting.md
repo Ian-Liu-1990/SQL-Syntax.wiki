@@ -13,6 +13,10 @@
 
 7. `編寫查詢以顯示姓名正好包含6個字符的員工的姓氏。`[**HINT**:_]()[**解題**]()
 
+8. `編寫查詢以顯示以'e'作為第三個字符的員工的姓氏`。[**HINT**:_]()[**解題**]()
+
+---------------------
+
 ## 練習
 1.
 ```SQL
@@ -79,4 +83,11 @@ WHERE LENGTH(Last_name) = 6
 SELECT last_name
 FROM employees
 WHERE Last_Name LIKE "______"
+```
+ 
+8. 
+```
+SELECT last_name
+FROM employees
+WHERE Last_Name LIKE "__e"
 ```
