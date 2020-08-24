@@ -11,6 +11,8 @@
 
 6. `查詢以顯示其工作是程序員(IT_PROG)，或貨運文員(SH_CLERK)且工資不等於$4,500，$10,000或$15,000的所有僱員的姓氏，工作和薪水。`[**HINT**:IN]()[**解題**]()
 
+7. `編寫查詢以顯示姓名正好包含6個字符的員工的姓氏。`[**HINT**:_]()[**解題**]()
+
 ## 練習
 1.
 ```SQL
@@ -63,4 +65,18 @@ SELECT last_name, job_id, ROUND(salary)
 FROM employees
 WHERE job_id IN ("IT_PROG", "SH_CLERK") AND
       salary NOT IN(4500, 10000, 15000);
+```
+
+7. 方法１
+```SQL
+SELECT last_name
+FROM employees
+WHERE LENGTH(Last_name) = 6
+```
+
+7. 方法２
+```SQL
+SELECT last_name
+FROM employees
+WHERE Last_Name LIKE "______"
 ```
