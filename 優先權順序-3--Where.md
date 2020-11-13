@@ -28,11 +28,21 @@
 
 ### ５. **ALL / ANY** : WHERE子查詢和聚集Having
 * [**語法**](https://www.w3schools.com/sql/sql_any_all.asp)
-1. ALL [等於 FOR ALL 等於 AND(全部條件滿足)]()
+
+1. ALL [等於 FOR ALL 等於 AND(全部條件滿足)，切記要**與傳回多筆結果作比較用ALL**]()
     1. A > ALL B
     2. A < ALL B
     3. A >= ALL B
     4. A <= ALL B
+
+```sql
+Select Name
+from employee
+where salary > ALL( #比所有部門平均薪資都高
+  select AVG(salary) # 巨集函數不能在where子句中出現，子能在Having或子查詢回傳結果!!!!!
+  where employees
+)
+```
 
 * **範例** : 查詢茶類產品質料中那些產品的建議單價 比 果汁類產品中所有建議單價都高
 
