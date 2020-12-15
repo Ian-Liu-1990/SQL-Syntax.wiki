@@ -17,6 +17,6 @@ CREATE TABLE [IF NOT EXISTS] tableName( #[IF NOT EXISTS] 防止表單重複
 
 ## 複製表單
 ```SQL
-CREATE TABLE table_name
-LIKE copy_table_name
+CREATE TABLE table_name_copy_ #表單名稱不可以有重複!!!!
+LIKE table_name
 ```
