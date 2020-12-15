@@ -14,3 +14,9 @@ CREATE TABLE [IF NOT EXISTS] tableName( #[IF NOT EXISTS] 防止表單重複
 5. data_type : 資料型態與可選大小
 
 ## 設置主鍵與參考鍵
+
+## 複製表單
+```SQL
+CREATE TABLE table_name
+LIKE copy_table_name
+```
