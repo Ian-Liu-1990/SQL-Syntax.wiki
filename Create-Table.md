@@ -15,7 +15,7 @@ CREATE TABLE [IF NOT EXISTS] tableName( #[IF NOT EXISTS] 防止表單重複
 
 ## 設置主鍵與參考鍵
 
-## 複製表單
+## 複製表單的[關聯綱要]()完全與被複製的表單一模一樣
 ```SQL
 CREATE TABLE table_name_copy_ #表單名稱不可以有重複!!!!
 LIKE table_name
