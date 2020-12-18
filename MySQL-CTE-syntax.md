@@ -23,3 +23,13 @@ WITH tableName_1 AS(
 ) SELECT *
   from tableName_2
 ```
+
+# 遞迴CTE
+* **定義** : 子查詢的對象需要參考自己
+```sql
+WITH RECURSIVE tableName AS(
+    initial_query
+UNION ALL
+    recursive_query
+)
+```
