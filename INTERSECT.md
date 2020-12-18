@@ -1,0 +1,4 @@
+# MYSQL不支援INERSECT
+## 方法1 INNER JOIN取DISTINCT
+
+## 方法2 SubQuery取DISTINCT
