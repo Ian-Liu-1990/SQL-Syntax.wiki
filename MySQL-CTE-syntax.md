@@ -12,3 +12,14 @@ AS(
 )
 ``` 
 4. 特色:有別於衍生表格，CTE可自己參考自己且呼叫多次
+
+# 管線的概念
+1. 第一個WITH的表單結果可成為 下一個WITH的表單操作
+```sql
+WITH tableName_1 AS(
+    DML
+), WITH tableName_2 AS(
+    DML
+) SELECT *
+  from tableName_2
+```
